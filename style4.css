@@ -1,0 +1,59 @@
+/*#box1{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    font-size:10px;
+}
+#box2{
+   /* height:50px;
+    width:30px;*/
+   /* width:100px;
+    background-color: yellow;
+    /* em means doubles to parent size*/
+    /*font-size:2em;
+    /* for width em is used for itself its width size not font size
+    width:5em;
+    rem means font size of root element chahe wo randomly body mein hi kiun na ho aur width multiply ho jaye gi rem se */
+   /* width:5rem;
+    /* vh means viewport yani jitni browser ki height hai uska percentage and same vw viewwidth */
+   /* height:50vh;
+    width:30vw;
+
+}*/
+
+
+
+
+div{
+    height:100px;
+
+    width:100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+
+
+}
+#box1{
+    position: static;
+}
+#box2{
+    position: relative;
+    top: 20px;
+
+}
+#box3{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+}
+
+#box4{
+     position: fixed;
+   right:10px;
+    
+    bottom:0;
+    width:100%;
+
+}

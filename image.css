@@ -1,0 +1,23 @@
+div{
+    height:100px;
+
+    width:100px;
+    
+    border: 2px solid black;
+    display: inline-block;
+
+
+}
+body{
+    background-image: url("nature-photo.jpg") ;
+    background-size:auto ;
+}
+
+#box1{
+    background-image: url("nature-photo.jpg");
+    background-size: cover;
+}
+#box2{
+    background-image: url("nature-photo.jpg");
+    background-size: contain;
+}
